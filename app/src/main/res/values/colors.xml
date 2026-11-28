@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="primary_indigo">#4F46E5</color>
+    <color name="primary_dark">#3730A3</color>
+    <color name="bg_slate">#F8FAFC</color>
+    <color name="text_dark">#0F172A</color>
+    <color name="text_muted">#64748B</color>
+
+    <!-- Branch Colors -->
+    <color name="cse_color">#4F46E5</color>
+    <color name="cse_bg">#EEF2FF</color>
+
+    <color name="it_color">#0D9488</color>
+    <color name="it_bg">#CCFBF1</color>
+
+    <color name="ece_color">#E11D48</color>
+    <color name="ece_bg">#FFE4E6</color>
+
+    <!-- Event Colors -->
+    <color name="chess_color">#7C3AED</color>
+    <color name="chess_bg">#F3E8FF</color>
+
+    <color name="carroms_color">#D97706</color>
+    <color name="carroms_bg">#FFFBEB</color>
+
+    <color name="tt_color">#2563EB</color>
+    <color name="tt_bg">#EFF6FF</color>
+
+    <color name="bgmi_color">#D97706</color>
+    <color name="bgmi_bg">#FFFBEB</color>
+
+    <color name="badminton_color">#059669</color>
+    <color name="badminton_bg">#ECFDF5</color>
+
+    <color name="hackathon_color">#4F46E5</color>
+    <color name="hackathon_bg">#EEF2FF</color>
+
+    <color name="cricket_color">#16A34A</color>
+    <color name="cricket_bg">#DCFCE7</color>
+
+    <color name="fitness_color">#DC2626</color>
+    <color name="fitness_bg">#FEE2E2</color>
+
+    <color name="success_color">#10B981</color>
+</resources>

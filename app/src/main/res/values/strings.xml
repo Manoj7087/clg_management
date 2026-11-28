@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sangamam - MVSR</string>
+    <string name="college_name">MVSR Engineering College</string>
+    <string name="fest_title">Sangamam</string>
+    <string name="fest_subtitle">Annual College Fest</string>
+
+    <string name="select_branch_prompt">Select Your Department / Branch</string>
+    <string name="select_event_prompt">Select an Event to Register</string>
+    <string name="branch_events_title">%1$s Events</string>
+
+    <!-- Branches -->
+    <string name="branch_cse">CSE</string>
+    <string name="branch_cse_full">Computer Science &amp; Engineering</string>
+    <string name="branch_it">IT</string>
+    <string name="branch_it_full">Information Technology</string>
+    <string name="branch_ece">ECE</string>
+    <string name="branch_ece_full">Electronics &amp; Communication Engg.</string>
+
+    <!-- Events -->
+    <string name="event_chess">Chess</string>
+    <string name="event_chess_desc">Mind &amp; Strategy Championship</string>
+    <string name="event_carroms">Carroms</string>
+    <string name="event_carroms_desc">Precision &amp; Board Tournament</string>
+    <string name="event_table_tennis">Table Tennis</string>
+    <string name="event_table_tennis_desc">Fast-Paced Ping Pong Match</string>
+
+    <string name="event_bgmi">BGMI Game</string>
+    <string name="event_bgmi_desc">Battle Royale Esports Championship</string>
+    <string name="event_badminton">Badminton</string>
+    <string name="event_badminton_desc">Smash &amp; Serve Tournament</string>
+    <string name="event_hackathon">Hackathon</string>
+    <string name="event_hackathon_desc">Code, Create &amp; Innovate</string>
+
+    <string name="event_cricket">Cricket</string>
+    <string name="event_cricket_desc">Inter-Department Cricket Cup</string>
+    <string name="event_fitness">Strength Training</string>
+    <string name="event_fitness_desc">Powerlifting &amp; Fitness Challenge</string>
+
+    <!-- Registration -->
+    <string name="registration_details">Registration Details</string>
+    <string name="label_name">Name</string>
+    <string name="hint_name">Enter your full name</string>
+    <string name="label_roll_no">Roll No</string>
+    <string name="hint_roll_no">Enter your roll number</string>
+    <string name="label_department">Department</string>
+    <string name="hint_department">Enter department (e.g., CSE, IT, ECE)</string>
+
+    <string name="btn_next">Next</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_home">Back to Home</string>
+
+    <string name="thank_you">Thank You!</string>
+    <string name="registration_successful">Your registration has been submitted successfully.</string>
+    <string name="details_summary">Registration Summary</string>
+    <string name="registered_branch">Branch:</string>
+    <string name="registered_for">Registered Event:</string>
+    <string name="event_badge_text">%1$s — %2$s</string>
+
+    <string name="error_name_required">Please enter your name</string>
+    <string name="error_roll_required">Please enter your roll number</string>
+    <string name="error_dept_required">Please enter your department</string>
+</resources>
